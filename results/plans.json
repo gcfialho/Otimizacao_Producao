@@ -1,0 +1,443 @@
+{
+  "greedy-original": {
+    "label": "Original greedy, max margin (2024)",
+    "days": [
+      [
+        "Escondidinho",
+        "Escondidinho"
+      ],
+      [
+        "Macarrão",
+        "Macarrão"
+      ],
+      [
+        "Panqueca",
+        "Panqueca"
+      ],
+      [
+        "Empadão",
+        "Estrogonofe"
+      ],
+      [
+        "Bolinho",
+        "Bolinho",
+        "Empadão"
+      ],
+      [
+        "Empadão",
+        "Pão de queijo (12 unid)",
+        "Pão de queijo (12 unid)"
+      ],
+      [
+        "Pão de queijo (12 unid)",
+        "Pão de queijo (12 unid)",
+        "Pão de queijo (12 unid)"
+      ],
+      [
+        "Lasanha"
+      ],
+      [
+        "Esfiha",
+        "Sanduíche natural"
+      ],
+      [
+        "Esfiha",
+        "Sanduíche natural"
+      ]
+    ],
+    "sold": {
+      "Bolinho": 24,
+      "Empadão": 26,
+      "Escondidinho": 42,
+      "Esfiha": 40,
+      "Estrogonofe": 12,
+      "Lasanha": 12,
+      "Macarrão": 24,
+      "Panqueca": 34,
+      "Pão de queijo (12 unid)": 12,
+      "Quiche": 0,
+      "Sanduíche natural": 16
+    },
+    "produced": {
+      "Bolinho": 26,
+      "Empadão": 27,
+      "Escondidinho": 44,
+      "Esfiha": 40,
+      "Estrogonofe": 18,
+      "Lasanha": 18,
+      "Macarrão": 42,
+      "Panqueca": 40,
+      "Pão de queijo (12 unid)": 20,
+      "Quiche": 0,
+      "Sanduíche natural": 16
+    }
+  },
+  "mixed-original": {
+    "label": "Original greedy, mixed focus (2024)",
+    "days": [
+      [
+        "Escondidinho",
+        "Escondidinho"
+      ],
+      [
+        "Macarrão",
+        "Macarrão"
+      ],
+      [
+        "Panqueca",
+        "Panqueca"
+      ],
+      [
+        "Bolinho",
+        "Bolinho",
+        "Bolinho"
+      ],
+      [
+        "Empadão",
+        "Esfiha"
+      ],
+      [
+        "Empadão",
+        "Esfiha"
+      ],
+      [
+        "Empadão",
+        "Esfiha"
+      ],
+      [
+        "Esfiha",
+        "Sanduíche natural"
+      ],
+      [
+        "Sanduíche natural",
+        "Sanduíche natural",
+        "Sanduíche natural"
+      ],
+      [
+        "Sanduíche natural",
+        "Sanduíche natural",
+        "Sanduíche natural"
+      ]
+    ],
+    "sold": {
+      "Bolinho": 24,
+      "Empadão": 26,
+      "Escondidinho": 42,
+      "Esfiha": 80,
+      "Estrogonofe": 0,
+      "Lasanha": 0,
+      "Macarrão": 24,
+      "Panqueca": 34,
+      "Pão de queijo (12 unid)": 0,
+      "Quiche": 0,
+      "Sanduíche natural": 56
+    },
+    "produced": {
+      "Bolinho": 39,
+      "Empadão": 27,
+      "Escondidinho": 44,
+      "Esfiha": 80,
+      "Estrogonofe": 0,
+      "Lasanha": 0,
+      "Macarrão": 42,
+      "Panqueca": 40,
+      "Pão de queijo (12 unid)": 0,
+      "Quiche": 0,
+      "Sanduíche natural": 56
+    }
+  },
+  "greedy-fixed": {
+    "label": "Greedy, max margin, fixed scoring",
+    "days": [
+      [
+        "Escondidinho",
+        "Macarrão"
+      ],
+      [
+        "Escondidinho",
+        "Panqueca"
+      ],
+      [
+        "Esfiha",
+        "Panqueca"
+      ],
+      [
+        "Empadão",
+        "Estrogonofe"
+      ],
+      [
+        "Bolinho",
+        "Bolinho",
+        "Empadão"
+      ],
+      [
+        "Empadão",
+        "Pão de queijo (12 unid)",
+        "Pão de queijo (12 unid)"
+      ],
+      [
+        "Lasanha"
+      ],
+      [
+        "Esfiha",
+        "Pão de queijo (12 unid)"
+      ],
+      [
+        "Esfiha",
+        "Sanduíche natural"
+      ],
+      [
+        "Esfiha",
+        "Sanduíche natural"
+      ]
+    ],
+    "sold": {
+      "Bolinho": 24,
+      "Empadão": 26,
+      "Escondidinho": 42,
+      "Esfiha": 80,
+      "Estrogonofe": 12,
+      "Lasanha": 12,
+      "Macarrão": 21,
+      "Panqueca": 34,
+      "Pão de queijo (12 unid)": 12,
+      "Quiche": 0,
+      "Sanduíche natural": 16
+    },
+    "produced": {
+      "Bolinho": 26,
+      "Empadão": 27,
+      "Escondidinho": 44,
+      "Esfiha": 80,
+      "Estrogonofe": 18,
+      "Lasanha": 18,
+      "Macarrão": 21,
+      "Panqueca": 40,
+      "Pão de queijo (12 unid)": 12,
+      "Quiche": 0,
+      "Sanduíche natural": 16
+    }
+  },
+  "mixed-fixed": {
+    "label": "Greedy, mixed focus, fixed scoring",
+    "days": [
+      [
+        "Escondidinho",
+        "Macarrão"
+      ],
+      [
+        "Escondidinho",
+        "Panqueca"
+      ],
+      [
+        "Esfiha",
+        "Panqueca"
+      ],
+      [
+        "Bolinho",
+        "Bolinho",
+        "Empadão"
+      ],
+      [
+        "Empadão",
+        "Esfiha"
+      ],
+      [
+        "Empadão",
+        "Esfiha"
+      ],
+      [
+        "Esfiha",
+        "Sanduíche natural"
+      ],
+      [
+        "Sanduíche natural",
+        "Sanduíche natural",
+        "Sanduíche natural"
+      ],
+      [
+        "Sanduíche natural",
+        "Sanduíche natural",
+        "Sanduíche natural"
+      ],
+      [
+        "Estrogonofe",
+        "Pão de queijo (12 unid)"
+      ]
+    ],
+    "sold": {
+      "Bolinho": 24,
+      "Empadão": 26,
+      "Escondidinho": 42,
+      "Esfiha": 80,
+      "Estrogonofe": 12,
+      "Lasanha": 0,
+      "Macarrão": 21,
+      "Panqueca": 34,
+      "Pão de queijo (12 unid)": 4,
+      "Quiche": 0,
+      "Sanduíche natural": 56
+    },
+    "produced": {
+      "Bolinho": 26,
+      "Empadão": 27,
+      "Escondidinho": 44,
+      "Esfiha": 80,
+      "Estrogonofe": 18,
+      "Lasanha": 0,
+      "Macarrão": 21,
+      "Panqueca": 40,
+      "Pão de queijo (12 unid)": 4,
+      "Quiche": 0,
+      "Sanduíche natural": 56
+    }
+  },
+  "milp": {
+    "label": "MILP, max margin",
+    "days": [
+      [
+        "Escondidinho",
+        "Escondidinho"
+      ],
+      [
+        "Esfiha",
+        "Panqueca"
+      ],
+      [
+        "Esfiha",
+        "Panqueca"
+      ],
+      [
+        "Esfiha",
+        "Macarrão"
+      ],
+      [
+        "Empadão",
+        "Estrogonofe"
+      ],
+      [
+        "Empadão",
+        "Pão de queijo (12 unid)",
+        "Pão de queijo (12 unid)"
+      ],
+      [
+        "Empadão",
+        "Esfiha"
+      ],
+      [
+        "Bolinho",
+        "Pão de queijo (12 unid)",
+        "Sanduíche natural"
+      ],
+      [
+        "Bolinho",
+        "Sanduíche natural",
+        "Sanduíche natural"
+      ],
+      [
+        "Lasanha"
+      ]
+    ],
+    "sold": {
+      "Bolinho": 24,
+      "Empadão": 26,
+      "Escondidinho": 42,
+      "Esfiha": 80,
+      "Estrogonofe": 12,
+      "Lasanha": 12,
+      "Macarrão": 21,
+      "Panqueca": 34,
+      "Pão de queijo (12 unid)": 12,
+      "Quiche": 0,
+      "Sanduíche natural": 24
+    },
+    "produced": {
+      "Bolinho": 26,
+      "Empadão": 27,
+      "Escondidinho": 44,
+      "Esfiha": 80,
+      "Estrogonofe": 18,
+      "Lasanha": 18,
+      "Macarrão": 21,
+      "Panqueca": 40,
+      "Pão de queijo (12 unid)": 12,
+      "Quiche": 0,
+      "Sanduíche natural": 24
+    }
+  },
+  "milp-units": {
+    "label": "MILP, units first, then margin",
+    "days": [
+      [
+        "Escondidinho",
+        "Escondidinho"
+      ],
+      [
+        "Esfiha",
+        "Panqueca"
+      ],
+      [
+        "Esfiha",
+        "Panqueca"
+      ],
+      [
+        "Esfiha",
+        "Macarrão"
+      ],
+      [
+        "Bolinho",
+        "Bolinho",
+        "Empadão"
+      ],
+      [
+        "Empadão",
+        "Estrogonofe"
+      ],
+      [
+        "Empadão",
+        "Esfiha"
+      ],
+      [
+        "Pão de queijo (12 unid)",
+        "Pão de queijo (12 unid)",
+        "Sanduíche natural"
+      ],
+      [
+        "Sanduíche natural",
+        "Sanduíche natural",
+        "Sanduíche natural"
+      ],
+      [
+        "Sanduíche natural",
+        "Sanduíche natural",
+        "Sanduíche natural"
+      ]
+    ],
+    "sold": {
+      "Bolinho": 24,
+      "Empadão": 26,
+      "Escondidinho": 42,
+      "Esfiha": 80,
+      "Estrogonofe": 12,
+      "Lasanha": 0,
+      "Macarrão": 21,
+      "Panqueca": 34,
+      "Pão de queijo (12 unid)": 8,
+      "Quiche": 0,
+      "Sanduíche natural": 56
+    },
+    "produced": {
+      "Bolinho": 26,
+      "Empadão": 27,
+      "Escondidinho": 44,
+      "Esfiha": 80,
+      "Estrogonofe": 18,
+      "Lasanha": 0,
+      "Macarrão": 21,
+      "Panqueca": 40,
+      "Pão de queijo (12 unid)": 8,
+      "Quiche": 0,
+      "Sanduíche natural": 56
+    }
+  }
+}
