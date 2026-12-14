@@ -1,0 +1,86 @@
+{
+  "instance": {
+    "products": 11,
+    "days": 10,
+    "capacity_min_per_day": 300.0,
+    "demand_units": 350
+  },
+  "bounds": {
+    "lp_relaxation_brl": 3459.45,
+    "all_demand_sold_brl": 3626.54
+  },
+  "feasible_day_options": 71,
+  "multisets_enumerated_per_day_by_original": 705431,
+  "strategies": [
+    {
+      "strategy": "greedy-original",
+      "label": "Original greedy, max margin (2024)",
+      "margin_brl": 2963.79,
+      "claimed_margin_brl": 3532.37,
+      "units_sold": 242,
+      "units_produced": 291,
+      "units_unsold": 49,
+      "minutes_used": 2683.4,
+      "batches": 22
+    },
+    {
+      "strategy": "mixed-original",
+      "label": "Original greedy, mixed focus (2024)",
+      "margin_brl": 2781.73,
+      "claimed_margin_brl": 3289.95,
+      "units_sold": 286,
+      "units_produced": 328,
+      "units_unsold": 42,
+      "minutes_used": 2643.2,
+      "batches": 23
+    },
+    {
+      "strategy": "greedy-fixed",
+      "label": "Greedy, max margin, fixed scoring",
+      "margin_brl": 3135.86,
+      "claimed_margin_brl": 3135.86,
+      "units_sold": 279,
+      "units_produced": 302,
+      "units_unsold": 23,
+      "minutes_used": 2678.9,
+      "batches": 21
+    },
+    {
+      "strategy": "mixed-fixed",
+      "label": "Greedy, mixed focus, fixed scoring",
+      "margin_brl": 3012.1,
+      "claimed_margin_brl": 3012.1,
+      "units_sold": 299,
+      "units_produced": 316,
+      "units_unsold": 17,
+      "minutes_used": 2680.7,
+      "batches": 23
+    },
+    {
+      "strategy": "milp",
+      "label": "MILP, max margin",
+      "margin_brl": 3184.94,
+      "claimed_margin_brl": 3184.94,
+      "units_sold": 287,
+      "units_produced": 310,
+      "units_unsold": 23,
+      "minutes_used": 2759.7,
+      "batches": 22
+    },
+    {
+      "strategy": "milp-units",
+      "label": "MILP, units first, then margin",
+      "margin_brl": 3087.78,
+      "claimed_margin_brl": 3087.78,
+      "units_sold": 303,
+      "units_produced": 320,
+      "units_unsold": 17,
+      "minutes_used": 2768.8,
+      "batches": 24
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  }
+}

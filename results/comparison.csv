@@ -1,0 +1,7 @@
+strategy,label,margin_brl,claimed_margin_brl,units_sold,units_produced,units_unsold,minutes_used,batches
+greedy-original,"Original greedy, max margin (2024)",2963.79,3532.37,242,291,49,2683.4,22
+mixed-original,"Original greedy, mixed focus (2024)",2781.73,3289.95,286,328,42,2643.2,23
+greedy-fixed,"Greedy, max margin, fixed scoring",3135.86,3135.86,279,302,23,2678.9,21
+mixed-fixed,"Greedy, mixed focus, fixed scoring",3012.1,3012.1,299,316,17,2680.7,23
+milp,"MILP, max margin",3184.94,3184.94,287,310,23,2759.7,22
+milp-units,"MILP, units first, then margin",3087.78,3087.78,303,320,17,2768.8,24
